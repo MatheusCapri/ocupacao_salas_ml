@@ -209,7 +209,7 @@ As tarefas foram organizadas em um quadro Kanban no TickTick, com uma coluna por
 | S3 Divisão + Escala | Dados prontos para os modelos, sem vazamento | 26/11 | 26/11 |
 | S4 Modelos | Escolher o modelo para a automação predial | 27/11 | 27/11 |
 | S5 Documentação | Repositório pronto para avaliação e portfólio | 28/11 | 27/11 |
-| S6 Vídeo + Entrega | Entregar no AVA com folga | 29/11 | [ ] |
+| S6 Vídeo + Entrega | Entregar no AVA com folga | 28/11 | [ ] |
 
 ![Quadro Kanban das Sprints no TickTick](docs/kanban_sprints.png)
 
@@ -228,7 +228,7 @@ As tarefas foram organizadas em um quadro Kanban no TickTick, com uma coluna por
 
 ## Vídeo de apresentação
 
-[ ] Link do vídeo
+[▶️ Assistir ao vídeo no Google Drive](https://drive.google.com/file/d/15IKi_DeGjY4SLIiv0TIMKC93Djt7-5JD/view?usp=sharing)
 
 ## Fonte dos dados
 
